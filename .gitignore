@@ -1,0 +1,7 @@
+training_images/
+test_images/
+results/
+temp/
+*.h5
+*.pt
+__pycache__/
